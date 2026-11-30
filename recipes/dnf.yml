@@ -4,11 +4,12 @@ type: dnf
 repos:
   copr:
     - imput/helium
+    - lyra/libjpeg
+    - patrickl/wine-staging-dev
   files:
     - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
   keys:
     - https://repos.fyralabs.com/terra45/key.asc
-  cleanup: true
 install:
   packages:
     # noctalia.dev
@@ -65,6 +66,15 @@ install:
     # Desktop
     - vesktop
     - helium-bin
+
+    # Pro Audio
+    - libcurl-gnutls
+    - wine
+    - wine-mono
+    - winetricks
+    - yabridge
+    - yabridge-tui
+    - libjpeg8
 remove:
   packages:
     - firefox
