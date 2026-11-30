@@ -44,6 +44,7 @@ install:
     - uupd
     - ydotool
     - https://github.com/knightinfected/PipeWireController/releases/download/v0.6.3/pipewire-control-center-0.6.3-1.fc44.noarch.rpm
+    - https://github.com/httpsworldview/openmeters/releases/download/v1.19.0/openmeters-1.19.0-0.x86_64.rpm
 
     # Terminal
     - fastfetch
