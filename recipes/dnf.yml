@@ -76,6 +76,7 @@ install:
     - yabridge
     - yabridge-tui
     - libjpeg8
+    - libxml2_2.13
 remove:
   packages:
     - firefox
