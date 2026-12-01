@@ -7,8 +7,10 @@ repos:
     - lyra/libjpeg
     - patrickl/wine-staging-dev
   files:
+    - https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
     - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
   keys:
+    - https://brave-browser-rpm-release.s3.brave.com/brave-core.asc
     - https://repos.fyralabs.com/terra45/key.asc
 install:
   packages:
@@ -65,6 +67,9 @@ install:
     - zsync
 
     # Desktop
+    - repo: brave-browser
+      packages:
+        - brave-browser
     - vesktop
     - helium-bin
 
