@@ -64,6 +64,7 @@ install:
     - google-noto-mono-fonts
     - google-noto-sans-fonts
     - nautilus
+    - papirus-icon-theme
     - zsync
 
     # Desktop
