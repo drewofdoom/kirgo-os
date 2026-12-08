@@ -9,9 +9,11 @@ repos:
   files:
     - https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
     - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
+    - https://packages.microsoft.com/yumrepos/vscode/config.repo
   keys:
     - https://brave-browser-rpm-release.s3.brave.com/brave-core.asc
     - https://repos.fyralabs.com/terra45/key.asc
+    - https://packages.microsoft.com/keys/microsoft.asc
 install:
   packages:
     # noctalia.dev
@@ -73,6 +75,8 @@ install:
         - brave-browser
     - helium-bin
     - vesktop
+    - zed
+    - code
     - https://proton.me/download/mail/linux/ProtonMail-desktop-beta.rpm
     - https://proton.me/download/pass/linux/proton-pass-1.45.0-1.x86_64.rpm
     - https://proton.me/download/authenticator/linux/ProtonAuthenticator.rpm
