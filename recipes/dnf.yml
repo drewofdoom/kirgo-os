@@ -71,8 +71,11 @@ install:
     - repo: brave-browser
       packages:
         - brave-browser
-    - vesktop
     - helium-bin
+    - vesktop
+    - https://proton.me/download/mail/linux/ProtonMail-desktop-beta.rpm
+    - https://proton.me/download/pass/linux/proton-pass-1.45.0-1.x86_64.rpm
+    - https://proton.me/download/authenticator/linux/ProtonAuthenticator.rpm
 
     # Pro Audio
     - libcurl-gnutls
