@@ -75,7 +75,6 @@ install:
         - brave-browser
     - helium-bin
     - vesktop
-    - zed
     - code
     - https://proton.me/download/mail/linux/ProtonMail-desktop-beta.rpm
     - https://proton.me/download/pass/linux/proton-pass-1.45.0-1.x86_64.rpm
