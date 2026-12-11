@@ -18,12 +18,13 @@ install:
   packages:
     # noctalia.dev
     # Umbriel (Window Manager), Noctalia (Shell), and greeter
-    - luciole-nightly
-    - luciole-nightly-fish-completion
+    - luciole
+    - luciole-fish-completion
     - noctalia
     - noctalia-greeter
-    - umbriel-nightly
-    - xdg-desktop-portal-umbriel-nightly
+    - umbriel
+    - umbriel-fish-completion
+    - xdg-desktop-portal-umbriel
 
     # Secrets management
     - git-credential-oo7
