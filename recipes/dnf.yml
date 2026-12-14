@@ -77,19 +77,20 @@ install:
     - helium-bin
     - vesktop
     - code
+    - zed
     - https://proton.me/download/mail/linux/ProtonMail-desktop-beta.rpm
     - https://proton.me/download/pass/linux/ProtonPass.rpm
     - https://proton.me/download/authenticator/linux/ProtonAuthenticator.rpm
 
     # Pro Audio
-    - libcurl-gnutls
-    - wine
-    - wine-mono
-    - winetricks
-    - yabridge
-    - yabridge-tui
-    - libjpeg8
-    - libxml2_2.13
+    # - libcurl-gnutls
+    # - wine
+    # - wine-mono
+    # - winetricks
+    # - yabridge
+    # - yabridge-tui
+    # - libjpeg8
+    # - libxml2_2.13
 remove:
   packages:
     - firefox
