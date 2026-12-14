@@ -39,11 +39,13 @@ install:
     - vulkan-tools
     - uupd
     - ydotool
-    - https://github.com/knightinfected/PipeWireController/releases/download/v0.6.3/pipewire-control-center-0.6.3-1.fc44.noarch.rpm
+    - https://github.com/knightinfected/PipeWireController/releases/download/v0.6.3/pipewire-control-center-0.6.3-1.fc45.noarch.rpm
     - https://github.com/httpsworldview/openmeters/releases/download/v1.20.0/openmeters-1.20.0-0.x86_64.rpm
 
     # Terminal
     - fastfetch
+    - foot
+    - foot-terminfo
     - ghostty
     - ghostty-fish-completion
     - ghostty-shell-integration
@@ -56,6 +58,8 @@ install:
     - bibata-cursor-theme
     - google-noto-mono-fonts
     - google-noto-sans-fonts
+    - liberation-fonts-all
+    - nwg-look
     - papirus-icon-theme
     - zsync
 
