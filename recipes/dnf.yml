@@ -2,10 +2,6 @@
 ---
 type: dnf
 repos:
-  copr:
-    - imput/helium
-    - lyra/libjpeg
-    - patrickl/wine-staging-dev
   files:
     - https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
     - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
@@ -33,11 +29,6 @@ install:
     - oo7-cli
     - pam_oo7
 
-    # Containers
-    - podman-compose
-    - podman-machine
-    - podman-tui
-
     # Utilities
     - gcc-c++
     - ntsync-autoload
@@ -55,7 +46,6 @@ install:
     - fastfetch
     - ghostty
     - ghostty-fish-completion
-    # - ghostty-nautilus
     - ghostty-shell-integration
     - ghostty-terminfo
     - glow
@@ -66,7 +56,6 @@ install:
     - bibata-cursor-theme
     - google-noto-mono-fonts
     - google-noto-sans-fonts
-    # - nautilus
     - papirus-icon-theme
     - zsync
 
@@ -74,24 +63,9 @@ install:
     - repo: brave-browser
       packages:
         - brave-browser
-    - helium-bin
     - vesktop
     - code
-    - zed
     - https://proton.me/download/mail/linux/ProtonMail-desktop-beta.rpm
     - https://proton.me/download/pass/linux/ProtonPass.rpm
     - https://proton.me/download/authenticator/linux/ProtonAuthenticator.rpm
-
-    # Pro Audio
-    # - libcurl-gnutls
-    # - wine
-    # - wine-mono
-    # - winetricks
-    # - yabridge
-    # - yabridge-tui
-    # - libjpeg8
-    # - libxml2_2.13
-remove:
-  packages:
-    - firefox
 ...
