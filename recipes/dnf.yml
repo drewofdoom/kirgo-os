@@ -46,10 +46,6 @@ install:
     - fastfetch
     - foot
     - foot-terminfo
-    - ghostty
-    - ghostty-fish-completion
-    - ghostty-shell-integration
-    - ghostty-terminfo
     - glow
 
     # Desktop essentials
