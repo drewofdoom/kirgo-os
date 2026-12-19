@@ -16,8 +16,6 @@ modules:
     nofile-limits: true
   - from-file: files.yml
   - from-file: systemd.yml
-
-  # AMD/Intel Specific
   - type: os-release
     properties:
       ID: kirgo
@@ -30,6 +28,5 @@ modules:
       DOCUMENTATION_URL: https://github.com/drewofdoom/kirgo-os
       SUPPORT_URL: https://github.com/drewofdoom/kirgo-os/issues/
       BUG_REPORT_URL: https://github.com/drewofdoom/kirgo-os/issues/
-
   - type: signing
 ...

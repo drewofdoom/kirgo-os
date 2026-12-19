@@ -2,6 +2,9 @@
 ---
 type: dnf
 repos:
+  copr:
+    enable:
+      - scottames/monstar
   files:
     - https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
     - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
@@ -47,6 +50,7 @@ install:
     - foot
     - foot-terminfo
     - glow
+    - monstar
 
     # Desktop essentials
     - adw-gtk3-theme

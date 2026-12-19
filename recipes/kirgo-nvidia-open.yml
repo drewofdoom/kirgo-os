@@ -11,13 +11,6 @@ labels:
 
 modules:
   - from-file: kargs.yml
-  - from-file: dnf.yml
-  - type: brew
-    nofile-limits: true
-  - from-file: files.yml
-  - from-file: systemd.yml
-
-  # Nvidia-specific
   - type: dnf
     repos:
       files:
@@ -33,6 +26,11 @@ modules:
         - mangohud
         - steam
         - VK_hdr_layer
+  - from-file: dnf.yml
+  - type: brew
+    nofile-limits: true
+  - from-file: files.yml
+  - from-file: systemd.yml
   - type: os-release
     properties:
       ID: kirgo
@@ -45,6 +43,5 @@ modules:
       DOCUMENTATION_URL: https://github.com/drewofdoom/kirgo-os
       SUPPORT_URL: https://github.com/drewofdoom/kirgo-os/issues/
       BUG_REPORT_URL: https://github.com/drewofdoom/kirgo-os/issues/
-
   - type: signing
 ...
