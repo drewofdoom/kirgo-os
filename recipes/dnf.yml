@@ -34,13 +34,16 @@ install:
 
     # Utilities
     - gcc-c++
+    - libxml2_2.13
     - ntsync-autoload
     - powertop
     - rclone
     - restic
     - tailscale
-    - vulkan-tools
     - uupd
+    - vulkan-tools
+    - xcb-util-image
+    - xcb-util-keysyms
     - ydotool
     - https://github.com/knightinfected/PipeWireController/releases/download/v0.6.3/pipewire-control-center-0.6.3-1.fc45.noarch.rpm
     - https://github.com/httpsworldview/openmeters/releases/download/v1.21.0/openmeters-1.21.0-0.x86_64.rpm
