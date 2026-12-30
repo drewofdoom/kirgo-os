@@ -50,8 +50,6 @@ install:
 
     # Terminal
     - fastfetch
-    - foot
-    - foot-terminfo
     - glow
     - monstar
 
