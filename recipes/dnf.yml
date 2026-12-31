@@ -46,7 +46,7 @@ install:
     - xcb-util-keysyms
     - ydotool
     - https://github.com/knightinfected/PipeWireController/releases/download/v0.6.3/pipewire-control-center-0.6.3-1.fc45.noarch.rpm
-    - https://github.com/httpsworldview/openmeters/releases/download/v1.21.0/openmeters-1.21.0-0.x86_64.rpm
+    - https://github.com/httpsworldview/openmeters/releases/download/v1.21.1/openmeters-1.21.1-0.x86_64.rpm
 
     # Terminal
     - fastfetch
